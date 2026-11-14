@@ -2,7 +2,7 @@
 date = '2026-11-07T15:45:47+08:00'
 draft = false
 title = 'Self-introduction'
-authors = ["itzactuallyanoob"]
+author = 'itzactuallyanoob'
 tags = ["Self-introduction"]
 pinned = true
 weight = 1

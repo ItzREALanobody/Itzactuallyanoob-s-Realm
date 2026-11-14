@@ -3,7 +3,7 @@
 # https://blowfish.page/docs/getting-started/
 
 # theme = "blowfish" # UNCOMMENT THIS LINE
-# baseURL = "https://example.vercel.app/"
+# baseURL = "https://blog.lz564yyds.qzz.io"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 
