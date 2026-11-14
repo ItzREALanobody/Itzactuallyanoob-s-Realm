@@ -1,0 +1,4 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+theme = 'blowfish'
+title = 'My New Hugo Project'

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Itzactuallyanoob&#39;s Blog Site</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Recent content in Tags on Itzactuallyanoob&#39;s Blog Site</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Fri, 13 Nov 2026 17:34:24 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Blogs</title>
+      <link>http://localhost:1313/tags/blogs/</link>
+      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
+      
+      <guid>http://localhost:1313/tags/blogs/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Itzactuallyanoob</title>
+      <link>http://localhost:1313/tags/itzactuallyanoob/</link>
+      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
+      
+      <guid>http://localhost:1313/tags/itzactuallyanoob/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Newest</title>
+      <link>http://localhost:1313/tags/newest/</link>
+      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
+      
+      <guid>http://localhost:1313/tags/newest/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>When You Get Back Home Late</title>
+      <link>http://localhost:1313/tags/when-you-get-back-home-late/</link>
+      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
+      
+      <guid>http://localhost:1313/tags/when-you-get-back-home-late/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Self-Introduction</title>
+      <link>http://localhost:1313/tags/self-introduction/</link>
+      <pubDate>Sat, 07 Nov 2026 15:45:47 +0800</pubDate>
+      
+      <guid>http://localhost:1313/tags/self-introduction/</guid>
+      <description></description>
+      
+    </item>
+    
+  </channel>
+</rss>

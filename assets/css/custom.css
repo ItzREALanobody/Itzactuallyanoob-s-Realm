@@ -1,0 +1,12 @@
+@font-face {
+    font-family: "MyFont";
+    src: url("/myblog/static/fonts/georgia.ttf") format("ttf");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+html {
+    font-family: "MyFont",Georgia, 'Times New Roman', Times, serif ;
+}
+

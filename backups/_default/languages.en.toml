@@ -1,0 +1,54 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "itzactuallyanoob's Blog Site"
+
+#[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  # logo = "img/logo.png"
+  # secondaryLogo = "img/secondary-logo.png"
+  # description = "my amazing english blog"
+  # copyright = "Copy _right_ :thinking_face:"
+
+# [params.author]
+#   name = "LZNBBBBBitzactuallyanoob"
+#   email = "lz567yyds@gmail.com"
+#   image = "img/blowfish_logo.png"
+#   imageQuality = 100
+#   headline = "i'm a lifefucker"
+#   bio = "Thanks,Blow fish"
+#   links = [
+#     { email = "mailto:lz567yyds@gmail.com" },
+#     { link = "http://myself.lz567yyds.cc.cd/" },
+#       twitter = "https://x.com/SantaFe1534950" 
+#    ]
+
+[[main]]
+  name = "Blog"
+  pageRef = "posts"
+  weight = 10
+
+[[main]]
+  name = "Topics"
+  pageRef = "topics"
+  weight = 20
+
+[[main]]
+  pre = "github"
+  name = "GitHub"
+  url = "https://github.com/nunocoracao/blowfish"
+  weight = 30
+
+[[main]]
+  identifier = "github2"
+  pre = "github"
+  url = "https://github.com/nunocoracao/blowfish"
+  weight = 40
+
+[[footer]]
+  name = "Privacy"
+  url = "https://external-link"

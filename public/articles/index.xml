@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Articles on itzactuallyanoob&#39;s Blog Site</title>
+    <link>http://localhost:1313/articles/</link>
+    <description>Recent content in Articles on itzactuallyanoob&#39;s Blog Site</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Sun, 01 Nov 2026 11:20:35 +0800</lastBuildDate><atom:link href="http://localhost:1313/articles/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Weather</title>
+      <link>http://localhost:1313/articles/weather/</link>
+      <pubDate>Sun, 01 Nov 2026 11:20:35 +0800</pubDate>
+      
+      <guid>http://localhost:1313/articles/weather/</guid>
+      <description>&lt;p&gt;&lt;em&gt;Today&amp;rsquo;s weather&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Clear,Sunny and cool&lt;/strong&gt;&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>About My Life</title>
+      <link>http://localhost:1313/articles/my-article/</link>
+      <pubDate>Sun, 01 Nov 2026 10:37:36 +0800</pubDate>
+      
+      <guid>http://localhost:1313/articles/my-article/</guid>
+      <description>&lt;p&gt;I am a homeless person,and i don&amp;rsquo;t live a happy life.&lt;br&gt;&#xA;This life got me so upset&lt;br&gt;&#xA;i can&amp;rsquo;t tell what i want&lt;br&gt;&#xA;i can&amp;rsquo;t say my words&lt;br&gt;&#xA;i can&amp;rsquo;t enjoy my favourite things&lt;br&gt;&#xA;i can&amp;rsquo;t develop my emotions and feelings&lt;br&gt;&#xA;i feel so tired&lt;br&gt;&#xA;i fucked up&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
