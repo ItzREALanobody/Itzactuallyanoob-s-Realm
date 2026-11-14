@@ -9,4 +9,4 @@ I practise my **writing skills** through this way.
 I think having a good writing skill can make a person who thinks all the time more **powerful** and **stronger** than others.  
 What's more,it makes language learning more **intersting** when using it.
 
-I also like using the tool []()
+ ![I couldn't help crying for this work.](Screenshot.png)
