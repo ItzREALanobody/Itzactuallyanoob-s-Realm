@@ -8,7 +8,7 @@ heroButtons:
     url: "/posts/"
     style: "outline" # "primary" (default) or "outline"
   - label: "About Myself"
-    url: "/posts/Self-introduction/"
+    url: "/posts/self-introduction/"
     style: "primary"
 ---
  *I practise my **writing skills** through this way.*
