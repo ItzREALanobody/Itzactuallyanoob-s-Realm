@@ -7,22 +7,12 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Fri, 13 Nov 2026 17:34:24 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
-    
-    <item>
-      <title>Blogs</title>
-      <link>http://localhost:1313/tags/blogs/</link>
-      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
-      
-      <guid>http://localhost:1313/tags/blogs/</guid>
-      <description></description>
-      
-    </item>
+    <lastBuildDate>Sat, 14 Nov 2026 10:15:07 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Itzactuallyanoob</title>
       <link>http://localhost:1313/tags/itzactuallyanoob/</link>
-      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
+      <pubDate>Sat, 14 Nov 2026 10:15:07 +0800</pubDate>
       
       <guid>http://localhost:1313/tags/itzactuallyanoob/</guid>
       <description></description>
@@ -32,9 +22,29 @@
     <item>
       <title>Newest</title>
       <link>http://localhost:1313/tags/newest/</link>
-      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
+      <pubDate>Sat, 14 Nov 2026 10:15:07 +0800</pubDate>
       
       <guid>http://localhost:1313/tags/newest/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Stories</title>
+      <link>http://localhost:1313/tags/stories/</link>
+      <pubDate>Sat, 14 Nov 2026 10:15:07 +0800</pubDate>
+      
+      <guid>http://localhost:1313/tags/stories/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Blogs</title>
+      <link>http://localhost:1313/tags/blogs/</link>
+      <pubDate>Fri, 13 Nov 2026 17:34:24 +0800</pubDate>
+      
+      <guid>http://localhost:1313/tags/blogs/</guid>
       <description></description>
       
     </item>
