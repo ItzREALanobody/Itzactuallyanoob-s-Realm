@@ -9,78 +9,80 @@ pinned = true
 weight = 1
 +++
 
-### *--------------Content--------------*
+### *--------------Contents--------------*
 •[*The Preface*](#the-preface)  
-•[*The Beginning*](#part-i-the-beginning)  
-•[*My Work*](#part-ii-my-work)  
-•[*All I Wanna Say Is...*](#part-iii-all-i-wanna-say-is)  
+•[*About Me*](#part-i-about-me)  
+•[*About My English*](#part-ii-about-my-english)  
+•[*About This Project*](#part-iii-about-this-project)   
+•[*The End*](#part-iv-the-end)   
     *-----------------------------------*
 -------------------------------------------------------  
 
 
 ## *The Preface*
-Time was *November 7,2026* .When i first wrote these words,i was 15 years old already.
+Time was *November 7,2026* .When i first wrote these words here,i was 15 years old already.
 
-Now just let me introduce myself.
+In the last 15 years,i didn't have an idea about building something,but i always thought i should show my power at some points.This situation lived on until last week.Last week,i suddenly found my old compositions and notes in a box.And to my surprise,they were just written in **English**.Although they seemed silly and wrong in grammar,those words in them still touched me a lot.So i decided to make something in English to continue the spirit of them.Also,i wanted to improve my skills in this language too.So i came up with such idea--a blog site.
 
-I'm a person who lives on earth.I don't think my face could be considered as a pretty beautiful one,but in fact it's not that ugly.Two big eyes and two ears are set up on my head with a normal mouth.Besides,I have two common but a little thinner arms.I don't know why god made them like two sticks. Fuck it.*btw i don't have any certain shiit which called Appearance Anxiety.**(REALLY)***
+Luckily,i had learnt some knowledge of programming.With the help of AI,i quickly complete the work.So now you see,a new blog site is living on the internet.
 
-I am a real English lover,though i'm actually very bad at it.All my english knowledge almost comes from my school's courses,and i don't think they are really helpful.But i have no other good choices,because i can't afford advanced lessons.I wanna learn this language better,but i'm not able to choose a normal way.   
+Words cannot describe how i felt when i saw it get ready.The follwing text will take one more step to introduce **it,and myself**.  
+*Hope there will be fewer grammar mistakes lol.*
 
-
-After spending some time researching,i decided to set up an English blog for myself. Luckily,i had got some program techniques.I took actions soon when i came up with this idea.  So yes,you now see this article on this site.
-
-All in all,this is me.Here are my thoughts.I'm not sure how long i will stick to it,maybe i would forget or try to do something else.But i will still try my best.
+### Alright,let's begin.
 
 
-Alright,let's begin.
 
-# *PART I |The beginning*  
-My English is pretty bad.  
+# *PART I |About Me*  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# *PART II |About My English*
+My English is not that good.  
 For example,this is what i speak this language like...
 
+# *PART III |About This Project*
+So i set up this project for my English study.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# *PART II |My Work*
-# *PART III |All I Wanna Say Is...*
+# *PART IV |The End*

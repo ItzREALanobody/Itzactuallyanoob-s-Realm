@@ -13,7 +13,7 @@ enableA11y = true
 enableSearch = true
 enableCodeCopy = true
 enableStructuredBreadcrumbs = true
-# enableStyledScrollbar = true # disable to use native scrollbar style (defaults to true)
+enableStyledScrollbar = true # disable to use native scrollbar style (defaults to true)
 
 replyByEmail = false
 
@@ -31,7 +31,7 @@ backgroundCanvas = true # render defaultBackgroundImage as a fixed backdrop on e
  defaultSocialImage = "/img/social-preview.png" # used as default for social media sharing (Open Graph and Twitter)
 hotlinkFeatureImage = true
 # Thumbnail aspect ratio as a number (e.g., "1.5", "1.0", "1.777")
-# thumbnailAspectRatio = "1.5"
+thumbnailAspectRatio = "1.5"
 # imagePosition = "50% 50%"
 
 # highlightCurrentMenuArea = true
@@ -66,7 +66,7 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
 
 [homepage]
   layout = "landing" # valid options: page, profile, hero, card, background, landing, custom
-  # layoutSwitcher = false # opt-in interactive preview of the built-in layouts
+  # layoutSwitcher = true # opt-in interactive preview of the built-in layouts
   homepageImage = "/img/background.png" # used in: hero, and card
   showRecent = true
   showRecentItems = 10
@@ -86,7 +86,7 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   showAuthor = true
   # showAuthorBottom = true
   showHero = true
-  # heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
+   heroStyle = "background" # valid options: basic, big, background, thumbAndBackground
   layoutBackgroundBlur = true # only used when heroStyle equals background or thumbAndBackground
   # layoutBackgroundBlurStyle = "fade" # valid options: fade, classic. Only used when heroStyle equals background
   layoutBackgroundHeaderSpace = true # only used when heroStyle equals background
