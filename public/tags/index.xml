@@ -9,14 +9,24 @@
     <managingEditor>lz567yyds@gmail.com (itzactuallyanoob)</managingEditor>
     <webMaster>lz567yyds@gmail.com (itzactuallyanoob)</webMaster>
     <copyright>❤itzactuallyanoob&#39;s Realm</copyright>
-    <lastBuildDate>Sat, 14 Nov 2026 17:41:54 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 20 Nov 2026 17:21:58 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>Blogs</title>
-      <link>http://localhost:1313/tags/blogs/</link>
-      <pubDate>Sat, 14 Nov 2026 17:41:54 +0800</pubDate>
+      <title>Crazy</title>
+      <link>http://localhost:1313/tags/crazy/</link>
+      <pubDate>Fri, 20 Nov 2026 17:21:58 +0800</pubDate>
       <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
-      <guid>http://localhost:1313/tags/blogs/</guid>
+      <guid>http://localhost:1313/tags/crazy/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Emo</title>
+      <link>http://localhost:1313/tags/emo/</link>
+      <pubDate>Fri, 20 Nov 2026 17:21:58 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/emo/</guid>
       <description></description>
       
     </item>
@@ -24,9 +34,59 @@
     <item>
       <title>Itzactuallyanoob</title>
       <link>http://localhost:1313/tags/itzactuallyanoob/</link>
-      <pubDate>Sat, 14 Nov 2026 17:41:54 +0800</pubDate>
+      <pubDate>Fri, 20 Nov 2026 17:21:58 +0800</pubDate>
       <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
       <guid>http://localhost:1313/tags/itzactuallyanoob/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Mad</title>
+      <link>http://localhost:1313/tags/mad/</link>
+      <pubDate>Fri, 20 Nov 2026 17:21:58 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/mad/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Newest</title>
+      <link>http://localhost:1313/tags/newest/</link>
+      <pubDate>Fri, 20 Nov 2026 17:21:58 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/newest/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Posts</title>
+      <link>http://localhost:1313/tags/posts/</link>
+      <pubDate>Fri, 20 Nov 2026 17:21:58 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/posts/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Was It Really   Hard to Go Home Earlier?</title>
+      <link>http://localhost:1313/tags/was-it-really---hard-to-go-home-earlier/</link>
+      <pubDate>Fri, 20 Nov 2026 17:21:58 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/was-it-really---hard-to-go-home-earlier/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Blogs</title>
+      <link>http://localhost:1313/tags/blogs/</link>
+      <pubDate>Sat, 14 Nov 2026 17:41:54 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/blogs/</guid>
       <description></description>
       
     </item>
@@ -47,16 +107,6 @@
       <pubDate>Sat, 14 Nov 2026 17:41:54 +0800</pubDate>
       <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
       <guid>http://localhost:1313/tags/music/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Newest</title>
-      <link>http://localhost:1313/tags/newest/</link>
-      <pubDate>Sat, 14 Nov 2026 17:41:54 +0800</pubDate>
-      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
-      <guid>http://localhost:1313/tags/newest/</guid>
       <description></description>
       
     </item>
