@@ -20,6 +20,11 @@
   weight = 50
 
 [[main]]
+  name = "Gallery"
+  pageRef = "gallery"
+  weight = 50
+
+[[main]]
   name = "Twitter"
   parent = "Contact Me"
   url = "https://x.com/ItzrealNobody"
@@ -31,7 +36,7 @@
   url = "https://github.com/ItzREALanobody"
   weight = 20
 
-# [[subnavigation]]
+ #[[subnavigation]]
   #name = "Tags"
   #pageRef = "tags"
   #weight = 100
