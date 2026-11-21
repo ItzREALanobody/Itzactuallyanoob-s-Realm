@@ -36,6 +36,8 @@
 
 
 
+![This is what the site looks like now.](Screenshot.png)
+
 
 
 
