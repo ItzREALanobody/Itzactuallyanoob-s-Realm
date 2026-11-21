@@ -1,15 +1,39 @@
-# <center>  **itzactuallyanoob's Blog**  </center>  
-  *<center>  -------This is my first **own** blog.------- </center>*
+<h1 align="center">Hi 👋, I'm itzrealanobody</h1>
+<h3 align="center">This Is A Blog Project For Practising Writing Skills</h3>
 
+<p align="left"> <a href="https://twitter.com/itzrealnobody" target="blank"><img src="https://img.shields.io/twitter/follow/itzrealnobody?logo=twitter&style=for-the-badge" alt="itzrealnobody" /></a> </p>
 
-# 🚀 **Introduction**
-This is a blog project built with [**Hugo**](https://github.com/gohugoio/hugo) and [**Blowfish**](https://github.com/nunocoracao/blowfish) 
+- 🔭 I’m currently working on [Itzactuallyanoob-s-Realm](https://github.com/ItzREALanobody/Itzactuallyanoob-s-Realm)
 
-I practise my **writing skills** through this way.  
-I think having a good writing skill can make a person who thinks all the time more **powerful** and **stronger** than others.  
-What's more,it makes language learning more **intersting** when using it.
+- 🌱 I’m currently learning **ENGLISH**
 
- ![I couldn't help crying for this work.](Screenshot.png)
+- 👯 I’m looking to collaborate on [Itzactuallyanoob-s-Realm](https://github.com/ItzREALanobody/Itzactuallyanoob-s-Realm)
+
+- 🤝 I’m looking for help with [Itzactuallyanoob-s-Realm](https://github.com/ItzREALanobody/Itzactuallyanoob-s-Realm)
+
+- 👨‍💻 All of my projects are available at [https://blog.lz564yyds.qzz.io/](https://blog.lz564yyds.qzz.io/)
+
+- 📝 I regularly write articles on [https://blog.lz564yyds.qzz.io/](https://blog.lz564yyds.qzz.io/)
+
+- 💬 Ask me about **ENGLISH**
+
+- 📫 How to reach me **lz567yyds@gmail.com**
+
+- 📄 Know about my experiences [https://blog.lz564yyds.qzz.io/posts/self-introduction/](https://blog.lz564yyds.qzz.io/posts/self-introduction/)
+
+- ⚡ Fun fact **I'm not a programmer**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://twitter.com/itzrealnobody" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="itzrealnobody" height="30" width="40" /></a>
+<a href="https://instagram.com/itzrealanobody" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itzrealanobody" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://gohugo.io/" target="_blank" rel="noreferrer"> <img src="https://api.iconify.design/logos-hugo.svg" alt="hugo" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=itzrealanobody&show_icons=true&theme=dark&locale=en" alt="itzrealanobody" /></p>
+
 
 
 
