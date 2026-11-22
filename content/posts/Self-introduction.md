@@ -11,7 +11,7 @@ weight = 1
 
 ### *--------------Contents--------------*
 •[*The Preface*](#the-preface)  
-•[*About Me (with someting else)*] (#part-i-about-me-and-all-i-wanna-say-about-my-life)  
+•[*About Me (with someting else)*](#part-i-about-me-and-all-i-wanna-say-about-my-life)  
 •[*About My English*](#part-ii-about-my-english)  
 •[*About This Project*](#part-iii-about-this-project)   
 •[*The End*](#part-iv-the-end)   
@@ -51,7 +51,7 @@ Words cannot describe how i felt when i saw it get ready.The follwing text will 
 
   Alright,i already wrote such many words.Just let me stop here.
 
-  ***I have more to say***
+  ***I have more to say...***
 
 
 
