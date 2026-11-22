@@ -67,14 +67,14 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
 [homepage]
   layout = "landing" # valid options: page, profile, hero, card, background, landing, custom
   # layoutSwitcher = true # opt-in interactive preview of the built-in layouts
-  homepageImage = "/img/background.png" # used in: hero, and card
+  homepageImage = "/img/background.jpg" # used in: hero, and card
   showRecent = true
   showRecentItems = 10
   showMoreLink = true
   showMoreLinkDest = "/posts/"
   cardView = false
   cardViewScreenWidth = false
-  layoutBackgroundBlur = true # only used when layout equals background
+  layoutBackgroundBlur = false # only used when layout equals background
   disableHeroImageFilter = true # only used when layout equals hero
 
 [article]
