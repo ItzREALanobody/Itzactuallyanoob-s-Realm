@@ -9,19 +9,25 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/i-wanna-play-this-game/</loc>
-    <lastmod>2026-11-21T10:20:20+08:00</lastmod>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-11-27T17:32:52+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-21T10:20:20+08:00</lastmod>
+    <loc>http://localhost:1313/posts/one-of-my-friends-wants-to-create-his-own-fiction/</loc>
+    <lastmod>2026-11-27T17:32:52+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-11-27T17:32:52+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/i-wanna-play-this-game/</loc>
     <lastmod>2026-11-21T10:20:20+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>

@@ -25,14 +25,14 @@ disableImageOptimizationMD = false
 disableTextInHeader = false
 # backgroundImageWidth = 1200
 
-# defaultBackgroundImage = "/img/wallpaper.png" # used as default for background images
+# defaultBackgroundImage = "/img/backgrounda.jpg" # used as default for background images
 backgroundCanvas = true # render defaultBackgroundImage as a fixed backdrop on every page
 # defaultFeaturedImage = "" # used as default for featured images in all articles
  defaultSocialImage = "/img/social-preview.png" # used as default for social media sharing (Open Graph and Twitter)
 hotlinkFeatureImage = true
 # Thumbnail aspect ratio as a number (e.g., "1.5", "1.0", "1.777")
 thumbnailAspectRatio = "1.5"
-# imagePosition = "50% 50%"
+imagePosition = "100% 100%"
 
 # highlightCurrentMenuArea = true
 # smartTOC = true
