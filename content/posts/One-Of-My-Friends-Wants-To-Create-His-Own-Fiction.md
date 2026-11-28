@@ -8,3 +8,4 @@ tags = ["Blogs","Newest","itzactuallyanoob","LeeSeaHua","Fiction","Novel","Frien
 +++
 
 *Let's pray for him.*
+*To Mr.Li*
