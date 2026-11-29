@@ -9,7 +9,7 @@
     <managingEditor>lz567yyds@gmail.com (itzactuallyanoob)</managingEditor>
     <webMaster>lz567yyds@gmail.com (itzactuallyanoob)</webMaster>
     <copyright>❤itzactuallyanoob&#39;s Realm</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 17:32:52 +0800</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 14:29:31 +0800</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Self-introduction</title>
@@ -22,12 +22,22 @@
     </item>
     
     <item>
+      <title>Learning Japanese</title>
+      <link>http://localhost:1313/posts/log-of-learning-japanese/</link>
+      <pubDate>Sun, 29 Nov 2026 14:29:31 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/posts/log-of-learning-japanese/</guid>
+      <description>&lt;h2 class=&#34;relative group&#34;&gt;&lt;em&gt;&lt;strong&gt;Day 1&lt;/strong&gt;&lt;/em&gt; &amp;ndash;Start Learning!&#xA;    &lt;div id=&#34;day-1-start-learning&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;&#xA;    &#xA;    &lt;span&#xA;        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;&#xA;        &lt;a class=&#34;text-primary-300 dark:text-neutral-700 !no-underline&#34; href=&#34;#day-1-start-learning&#34; aria-label=&#34;Anchor&#34;&gt;#&lt;/a&gt;&#xA;    &lt;/span&gt;&#xA;    &#xA;&lt;/h2&gt;&#xA;&lt;figure&gt;&lt;img&#xA;    class=&#34;my-0 rounded-md&#34;&#xA;    loading=&#34;lazy&#34;&#xA;    decoding=&#34;async&#34;&#xA;    fetchpriority=&#34;auto&#34;&#xA;    alt=&#34;ALT&#34;&#xA;    width=&#34;1280&#34;&#xA;    height=&#34;720&#34;&#xA;    src=&#34;http://localhost:1313/Log-of-Learning-Japanese/day1_hu_47f7906b96187620.jpg&#34;&#xA;    srcset=&#34;http://localhost:1313/Log-of-Learning-Japanese/day1_hu_47f7906b96187620.jpg 800w, http://localhost:1313/Log-of-Learning-Japanese/day1.jpg 1280w&#34;&#xA;    sizes=&#34;(min-width: 768px) 50vw, 65vw&#34;&#xA;    data-zoom-src=&#34;http://localhost:1313/Log-of-Learning-Japanese/day1.jpg&#34;&gt;&lt;figcaption&gt;&lt;strong&gt;It&amp;rsquo;s OK :)&lt;/strong&gt;&lt;/figcaption&gt;&lt;/figure&gt;</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/log-of-learning-japanese/featured.png" />
+    </item>
+    
+    <item>
       <title>One of My Friends Wants to Create His Own Fiction</title>
       <link>http://localhost:1313/posts/one-of-my-friends-wants-to-create-his-own-fiction/</link>
       <pubDate>Fri, 27 Nov 2026 17:32:52 +0800</pubDate>
       <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
       <guid>http://localhost:1313/posts/one-of-my-friends-wants-to-create-his-own-fiction/</guid>
-      <description>&lt;p&gt;&lt;em&gt;Let&amp;rsquo;s pray for him.&lt;/em&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;em&gt;Let&amp;rsquo;s pray for him.&lt;/em&gt;&#xA;&lt;em&gt;To Mr.Li&lt;/em&gt;&lt;/p&gt;</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/one-of-my-friends-wants-to-create-his-own-fiction/featured.png" />
     </item>
     
