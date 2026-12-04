@@ -8,4 +8,8 @@ tags = ["Blogs","Newest","itzactuallyanoob","LeeSeaHua","Fiction","Novel","Frien
 +++
 
 *Let's pray for him.*
-*To Mr.Li*
+*To Mr.Li*  
+He's pretty crazy about fictions...
+# **HERE IS HIS [GREAT WORK](https://www.qidian.com/book/1051970456/)👇👇👇👇👇👇👇👇👇👇👇👇👇**
+![*written in Chinese*](/img/One-Of-My-Friends-Wants-To-Create-His-Own-Fiction/fiction.png "***written in Chinese***
+")

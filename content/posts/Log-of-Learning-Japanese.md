@@ -8,4 +8,7 @@ description = "Here are my true reactions of learning Japanese"
 tags = ["Japanese","itzactuallyanoob","Reaction"]
 +++
 ## ***Day 1*** --Start Learning!
-![ALT](/Log-of-Learning-Japanese/day1.jpg "**It's OK :)**")
+![ALT](/Log-of-Learning-Japanese/day1.jpg "**It's OK :)**")  
+SO CRAZY JAPANESE 日本語わ可愛いてす!
+
+## ***Day 2*** --Learning the Pronunciation...
