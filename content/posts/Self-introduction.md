@@ -49,7 +49,7 @@ Words cannot describe how i felt when i saw it get ready.The follwing text will 
 
   Next,i will talk about my home.There are not so many people in my family,only 4 are in it.Like other families,we are living a common and happy life.My dad often watches TV and listens to the radio and his favourite songs.My mom is busy doing her business,she really likes her job--selling beaf.And yes,i also have a sister,she does what she likes to do best all the day too.(*actually i don't know about her very much because i once argued with her and now we are separated*)
   
-  Now im gonna tell a serious problem about me.Can you actually imagine how sad being silly out of control is.I have such a problem.Sometimes i just can't save myself from the edge of making mistakes.It makes me feel really less confident and sad.Because of this,i find no way to improve.Every time i wanna change this situation,i always fail.**But luckily i sitll have a passion to try to get over my failure.** Now i'm still trying different ways to change myself and turn myself into a more excellent person. 
+  Now im gonna tell a serious problem about me.Can you actually imagine how sad being silly out of control is.I have such a problem.Sometimes i just can't save myself from the edge of making mistakes.It makes me feel really less confident and sad.Because of this,i find no way to improve.Every time i wanna change this situation,i always fail.**But luckily i still have a passion to try to get over my failure.** Now i'm still trying different ways to change myself and turn myself into a more excellent person. 
 
 
 
