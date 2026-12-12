@@ -20,14 +20,27 @@
   weight = 50
 
 [[main]]
+  name = "Visuals"
+  pageRef = "gallery"
+  weight = 50
+
+[[main]]
+  parent = "Visuals"
   name = "Gallery"
   pageRef = "gallery"
   weight = 50
 
 [[main]]
+  parent = "Visuals"
   name = "Memory"
   pageRef = "Final-Sports-Day"
   weight = 50  
+
+[[main]]
+  parent = "Visuals"
+  name = "Class"
+  pageRef = "SchoolMeeting"
+  weight = 50
 
 [[main]]
   name = "Twitter"

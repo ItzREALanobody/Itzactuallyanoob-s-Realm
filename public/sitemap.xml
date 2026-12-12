@@ -9,8 +9,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-29T16:25:23+08:00</lastmod>
+    <loc>http://localhost:1313/posts/log-of-learning-japanese/</loc>
+    <lastmod>2026-11-29T14:29:31+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -21,14 +21,20 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-11-29T16:25:23+08:00</lastmod>
+    <loc>http://localhost:1313/posts/how-i-felt-with-the-stay-with-my-parents/</loc>
+    <lastmod>2026-12-12T10:23:19+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/log-of-learning-japanese/</loc>
-    <lastmod>2026-11-29T14:29:31+08:00</lastmod>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-12T10:23:19+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-12T10:23:19+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -81,6 +87,11 @@
   </url>
   <url>
     <loc>http://localhost:1313/gallery/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/schoolmeeting/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

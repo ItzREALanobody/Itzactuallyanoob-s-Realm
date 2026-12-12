@@ -1,0 +1,100 @@
+
+{{ define "main" }}
+
+{{ $images := .Resources.ByType "image" }}
+
+<div class="gallery-page">
+
+    <header class="gallery-header">
+        <h1 align="center">School Meeting</h1>
+        <p align="center">It was so impressive...</p>
+        
+        <p align="center" class="gallery-count">
+            {{ len $images }} VISUALS
+        </p>
+    </header>
+
+    <div class="gallery-grid" id="gallery-grid">
+
+        {{ range $index, $image := $images }}
+        <a
+            class="gallery-item"
+            
+            data-index="{{ $index }}"
+            data-full="{{ $image.RelPermalink }}"
+            aria-label="View {{ $image.Name }}"
+        >
+            <img
+                src="{{ $image.RelPermalink }}"
+                alt="{{ $image.Name }}"
+                loading="lazy"
+                decoding="async"
+                class="nozoom"
+            >
+
+            <span class="gallery-item-caption">
+                {{ $image.Name }}
+            </span>
+        </a>
+        {{ end }}
+
+    </div>
+
+</div>
+
+<!-- Lightbox -->
+<div
+    class="gallery-lightbox"
+    id="gallery-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Image viewer"
+    hidden
+>
+    <button
+        class="gallery-close"
+        id="gallery-close"
+        aria-label="Close"
+    >×</button>
+
+    <button
+        class="gallery-prev"
+        id="gallery-prev"
+        aria-label="Previous image"
+    >‹</button>
+
+    <div class="gallery-lightbox-content">
+        <img
+            id="gallery-lightbox-image"
+            src=""
+            alt=""
+        >
+
+        <div
+            class="gallery-lightbox-caption"
+            id="gallery-lightbox-caption"
+        ></div>
+    </div>
+
+    <button
+        class="gallery-next"
+        id="gallery-next"
+        aria-label="Next image"
+    >›</button>
+
+    <div class="gallery-lightbox-counter" id="gallery-counter">
+        01 / 01
+    </div>
+
+</div>
+
+{{ with resources.Get "js/gallery.js" }}
+    {{ $script := . | minify | fingerprint }}
+    <script
+        src="{{ $script.RelPermalink }}"
+        integrity="{{ $script.Data.Integrity }}"
+        defer
+    ></script>
+{{ end }}
+
+{{ end }}

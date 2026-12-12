@@ -9,14 +9,44 @@
     <managingEditor>lz567yyds@gmail.com (itzactuallyanoob)</managingEditor>
     <webMaster>lz567yyds@gmail.com (itzactuallyanoob)</webMaster>
     <copyright>❤itzactuallyanoob&#39;s Realm</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 16:25:23 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 10:23:19 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Blogs</title>
+      <link>http://localhost:1313/tags/blogs/</link>
+      <pubDate>Sat, 12 Dec 2026 10:23:19 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/blogs/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>Itzactuallyanoob</title>
       <link>http://localhost:1313/tags/itzactuallyanoob/</link>
-      <pubDate>Sun, 29 Nov 2026 16:25:23 +0800</pubDate>
+      <pubDate>Sat, 12 Dec 2026 10:23:19 +0800</pubDate>
       <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
       <guid>http://localhost:1313/tags/itzactuallyanoob/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Newest</title>
+      <link>http://localhost:1313/tags/newest/</link>
+      <pubDate>Sat, 12 Dec 2026 10:23:19 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/newest/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Parents</title>
+      <link>http://localhost:1313/tags/parents/</link>
+      <pubDate>Sat, 12 Dec 2026 10:23:19 +0800</pubDate>
+      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
+      <guid>http://localhost:1313/tags/parents/</guid>
       <description></description>
       
     </item>
@@ -27,16 +57,6 @@
       <pubDate>Sun, 29 Nov 2026 16:25:23 +0800</pubDate>
       <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
       <guid>http://localhost:1313/tags/listen1/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Newest</title>
-      <link>http://localhost:1313/tags/newest/</link>
-      <pubDate>Sun, 29 Nov 2026 16:25:23 +0800</pubDate>
-      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
-      <guid>http://localhost:1313/tags/newest/</guid>
       <description></description>
       
     </item>
@@ -77,16 +97,6 @@
       <pubDate>Fri, 27 Nov 2026 17:32:52 +0800</pubDate>
       <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
       <guid>http://localhost:1313/tags/black/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Blogs</title>
-      <link>http://localhost:1313/tags/blogs/</link>
-      <pubDate>Fri, 27 Nov 2026 17:32:52 +0800</pubDate>
-      <author>lz567yyds@gmail.com (itzactuallyanoob)</author>
-      <guid>http://localhost:1313/tags/blogs/</guid>
       <description></description>
       
     </item>

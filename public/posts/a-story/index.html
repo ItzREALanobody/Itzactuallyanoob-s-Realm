@@ -511,37 +511,80 @@
     
       
   
-    <a
-      href="/gallery/"
-      
-      class="flex items-center bf-icon-color-hover"
-      aria-label="Gallery"
-      title="Gallery">
-      
-      
-        <span class="text-sm font-medium break-normal">
-          Gallery
-        </span>
-      
-    </a>
-  
-
-    
-      
-  
-    <a
-      href="/final-sports-day/"
-      
-      class="flex items-center bf-icon-color-hover"
-      aria-label="Memory"
-      title="Visuals of the Final Sports Day">
-      
-      
-        <span class="text-sm font-medium break-normal">
-          Memory
-        </span>
-      
-    </a>
+    <div class="nested-menu">
+      <div class="cursor-pointer flex items-center">
+        <a
+          
+            href="/gallery/"
+            
+          
+          aria-label="Visuals"
+          aria-haspopup="true"
+          aria-expanded="false"
+          class="flex items-center text-sm font-medium bf-icon-color-hover"
+          title="Gallery">
+          
+          <span class="text-sm font-medium break-normal" title="Gallery">
+            Visuals
+          </span>
+          <span>
+            <span class="relative block icon"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 20 20"
+  fill="currentColor"
+  aria-hidden="true"
+>
+  <path
+    fill-rule="evenodd"
+    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+    clip-rule="evenodd"
+  />
+</svg>
+</span>
+          </span>
+        </a>
+      </div>
+      <div class="menuhide">
+        <div class="p-5 mt-2 rounded-xl border border-neutral-200/80 bg-neutral/95 shadow-2xl shadow-neutral-900/20 dark:border-neutral-700/80 dark:bg-neutral-800/95">
+          <div class="flex flex-col space-y-3">
+            
+              <a
+                href="/schoolmeeting/"
+                
+                aria-label="Class"
+                class="flex items-center bf-icon-color-hover">
+                
+                <span class="text-sm font-sm" title="School Meeting">
+                  Class
+                </span>
+              </a>
+            
+              <a
+                href="/gallery/"
+                
+                aria-label="Gallery"
+                class="flex items-center bf-icon-color-hover">
+                
+                <span class="text-sm font-sm" title="Gallery">
+                  Gallery
+                </span>
+              </a>
+            
+              <a
+                href="/final-sports-day/"
+                
+                aria-label="Memory"
+                class="flex items-center bf-icon-color-hover">
+                
+                <span class="text-sm font-sm" title="Visuals of the Final Sports Day">
+                  Memory
+                </span>
+              </a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
   
 
     
@@ -884,36 +927,83 @@
       <div class="flex items-center gap-4">
         <a
           href="/gallery/"
-          aria-label="Gallery"
+          aria-label="Visuals"
           
           class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
           
           <span title="Gallery" class="text-2xl font-bold tracking-tight">
-            Gallery
+            Visuals
           </span>
         </a>
+        
+          <label
+            for="fullscreen-submenu-visuals"
+            tabindex="0"
+            role="button"
+            aria-expanded="true"
+            aria-label="Toggle submenu"
+            class="ms-auto flex items-center justify-center h-10 w-10 cursor-pointer rounded-lg bf-icon-color-hover border bf-border-color bf-border-color-hover">
+            <span class="relative block icon"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 20 20"
+  fill="currentColor"
+  aria-hidden="true"
+>
+  <path
+    fill-rule="evenodd"
+    d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+    clip-rule="evenodd"
+  />
+</svg>
+</span>
+          </label>
         
       </div>
 
       
-    </div>
-  
-    
-    <div class="px-2">
-      <div class="flex items-center gap-4">
-        <a
-          href="/final-sports-day/"
-          aria-label="Memory"
-          
-          class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
-          
-          <span title="Visuals of the Final Sports Day" class="text-2xl font-bold tracking-tight">
-            Memory
-          </span>
-        </a>
-        
-      </div>
+        <input checked type="checkbox" id="fullscreen-submenu-visuals" autocomplete="off" class="hidden peer/full">
 
+        <div
+          class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 peer-checked/full:grid-rows-[1fr]">
+          <div class="overflow-hidden">
+            <div class="ms-7 mt-4">
+              
+                <a
+                  href="/schoolmeeting/"
+                  aria-label="Class"
+                  
+                  class="flex items-center gap-3 p-2 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+                  
+                  <span title="School Meeting" class="text-lg">
+                    Class
+                  </span>
+                </a>
+              
+                <a
+                  href="/gallery/"
+                  aria-label="Gallery"
+                  
+                  class="flex items-center gap-3 p-2 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+                  
+                  <span title="Gallery" class="text-lg">
+                    Gallery
+                  </span>
+                </a>
+              
+                <a
+                  href="/final-sports-day/"
+                  aria-label="Memory"
+                  
+                  class="flex items-center gap-3 p-2 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+                  
+                  <span title="Visuals of the Final Sports Day" class="text-lg">
+                    Memory
+                  </span>
+                </a>
+              
+            </div>
+          </div>
+        </div>
       
     </div>
   

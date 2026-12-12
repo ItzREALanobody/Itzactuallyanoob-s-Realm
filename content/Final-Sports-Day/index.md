@@ -1,5 +1,5 @@
 +++
 title = "Visuals of the Final Sports Day"
-type = "spportsday"
+type = "sportsday"
 layout = "single"
 +++
