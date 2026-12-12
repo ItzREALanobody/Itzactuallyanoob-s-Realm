@@ -43,6 +43,12 @@
   weight = 50
 
 [[main]]
+  parent = "Visuals"
+  name = "C.A.R.D.S Collection"
+  pageRef = "cards"
+  weight = 50  
+
+[[main]]
   name = "Twitter"
   parent = "Contact Me"
   url = "https://x.com/ItzrealNobody"
