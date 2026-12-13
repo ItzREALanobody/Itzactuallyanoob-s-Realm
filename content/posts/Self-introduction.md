@@ -97,9 +97,12 @@ Words cannot describe how i felt when i saw it get ready.The follwing text will 
 
 
 # *PART II |About My English*
-My English is not that good.  
+My English is not that good.     
 For example,this is what i speak this language like...
 
+And i sitll wanna try my best to fix my grammar problems.
+
+But actually I think i have good vocabulary. I'm really good at memorizing words. I have many ways.
 # *PART III |About This Project*
 So i set up this project for my English study.
 
