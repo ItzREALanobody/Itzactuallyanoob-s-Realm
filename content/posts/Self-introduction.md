@@ -51,7 +51,7 @@ Words cannot describe how i felt when i saw it get ready.The follwing text will 
   
   Now im gonna tell a serious problem about me.Can you actually imagine how sad being silly out of control is.I have such a problem.Sometimes i just can't save myself from the edge of making mistakes.It makes me feel really less confident and sad.Because of this,i find no way to improve.Every time i wanna change this situation,i always fail.**But luckily i still have a passion to try to get over my failure.** Now i'm still trying different ways to change myself and turn myself into a more excellent person. 
 
-
+  **So i think im a lazy but OK boy~**
 
 
   Alright,i already wrote such many words.Just let me stop here.
