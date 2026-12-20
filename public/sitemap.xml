@@ -21,19 +21,25 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/how-i-felt-with-the-stay-with-my-parents/</loc>
-    <lastmod>2026-12-12T10:23:19+08:00</lastmod>
+    <loc>http://localhost:1313/posts/a-chant-for-24gbram/</loc>
+    <lastmod>2026-12-19T09:47:45+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-12T10:23:19+08:00</lastmod>
+    <lastmod>2026-12-19T09:47:45+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-19T09:47:45+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/how-i-felt-with-the-stay-with-my-parents/</loc>
     <lastmod>2026-12-12T10:23:19+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>

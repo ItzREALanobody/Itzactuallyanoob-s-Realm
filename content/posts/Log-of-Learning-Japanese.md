@@ -15,3 +15,4 @@ tags = ["Japanese","itzactuallyanoob","Reaction"]
 ![ALT](/Log-of-Learning-Japanese/day02.jpg "**I just copied lots of characters in Japanese...**")
 
 ## ***Day 3*** --I think I have made progress...
+![ALT](/Log-of-Learning-Japanese/day03.jpg "**I need more practice, actually.　おはよまさ先生**")
