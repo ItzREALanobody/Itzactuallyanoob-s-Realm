@@ -99,8 +99,9 @@ Words cannot describe how i felt when i saw it get ready.The follwing text will 
 # *PART II |About My English*
 My English is not that good.     
 For example,this is what i speak this language like...
+![For example,this is what i speak this language like...](/Self/1.jpg)
 
-And i sitll wanna try my best to fix my grammar problems.
+I don't have a sense of seeing it as my mother tongue.
 
 But actually I think i have good vocabulary. I'm really good at memorizing words. I have many ways.
 # *PART III |About This Project*
